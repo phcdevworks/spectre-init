@@ -11,20 +11,19 @@ For every TODO item Claude Code completes, use this sequence in the same change:
 
 If implementation is incomplete or any required check fails, keep the TODO item open and do not describe the work as shipped.
 
-Primary AI maintainer: **Claude Code** (claude-sonnet-4-6)
+Primary AI maintainer: **Claude Code**
 Human owner: PHCDevworks / Bradley Potts
 
-## Git Access — Denied
+## Git Access — Read-Only
 
-**Claude Code has zero git access in this repo, as part of a companywide
+**Claude Code has read-only git access in this repo, as part of a companywide
 policy.** Claude Code must not run `git commit`, `git push`, `git tag`, or
-any other git command — read-only or mutating — here. This supersedes the
+any other git command that changes the repository, its refs, its configuration, or a remote — here. This supersedes the
 prior commit/push/tag grant described in [AGENTS.md](./AGENTS.md). OpenAI
 Codex now executes all git operations for this repo; see
 [AGENTS.md](./AGENTS.md) and [CODEX.md](./CODEX.md).
 
-When work is ready, Claude Code runs `npm run check`, then stops short of any
-git command and hands off to Codex (or Bradley Potts) with a summary of files
+When work is ready, Claude Code runs `npm run check`, then stops short of any mutating git command and hands off to Codex (or Bradley Potts) with a summary of files
 changed and validation performed.
 
 ## Multi-Agent Team
@@ -52,15 +51,14 @@ Scaffolding-only scope, zero-hex enforcement, and template token rules are defin
 ```text
 src/
   index.ts          — CLI entry point (shebang, arg parsing, scaffold logic)
+scripts/            — TypeScript check and release helpers run by npm scripts
 templates/
-  vanilla/          — Default Spectre vanilla TS starter
-    index.html
-    src/main.ts
-    package.json
-    tsconfig.json
-    vite.config.ts
-    _gitignore       — restored to .gitignore in generated projects
-    AGENTS.md
+  vanilla/          — Default Spectre vanilla TS starter (Vite)
+  shell-app/        — Shell, router, signals, and components starter (Vite)
+  astro/            — Astro starter using spectre-ui-astro
+                      Each template carries package.json, tsconfig.json,
+                      spectre.manifest.json, AGENTS.md, src/, and _gitignore
+                      (restored to .gitignore in generated projects)
 dist/               — Compiled output (git-ignored, npm-published)
 ```
 

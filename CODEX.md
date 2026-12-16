@@ -9,7 +9,7 @@ agent for this repository. Claude Code remains the primary AI developer and
 Codex is now also responsible for executing git operations — commit, push,
 tag — for work Claude Code has validated and handed off in this repo, in
 addition to Codex's own documentation, release, and hygiene commits, since
-Claude Code has zero git access companywide as of 2026-08-13.
+Claude Code has read-only git access companywide as of 2026-12-12 (none from 2026-08-13).
 
 ## Operating Role
 
@@ -34,12 +34,12 @@ Claude Code has zero git access companywide as of 2026-08-13.
 - Repo hygiene, config cleanup, and AI-agent instruction alignment.
 - Small refactors that reduce release risk or clarify existing behavior.
 
-## Startup Checklist
+## Entry Point
 
 1. Read `AGENTS.md` for canonical agent coordination and role boundaries.
 2. Read `CLAUDE.md` for the project implementation guide.
 3. Read `TODO.md`, especially current P0 items.
-4. Check `git status --short` and preserve user, Claude Code, Jules, Copilot, Grok, or
+4. Check `git status --short` and preserve user, Claude Code, Antigravity, Copilot, Grok, or
    other reviewer changes.
 5. Inspect the files relevant to the requested change before editing.
 6. Confirm whether the work touches `src/index.ts`, `templates/`, docs, or
@@ -83,7 +83,10 @@ Before cutting a release, Codex should verify:
    summarize, condense, paraphrase, add to, or omit the remaining changelog
    content — `--notes` inline freeform text is never used, even for a short
    release.
-6. `npm publish` is **not** run by Codex — that stays with Bradley Potts.
+6. `npm publish` is **not** run by Codex — that stays with Bradley Potts, who
+   runs the manual `Publish to npm` workflow
+   (`.github/workflows/publish.yml`) from the Actions tab once the tag is
+   pushed.
 
 ## Config Hygiene
 
@@ -91,7 +94,7 @@ Before cutting a release, Codex should verify:
 - Keep `CODEX.md` focused on Codex responsibilities instead of duplicating the
   full project guide from `CLAUDE.md`.
 - Keep `.github/copilot-instructions.md` concise and support-oriented.
-- Keep Jules guidance aligned between root `AGENTS.md` and `JULES.md`.
+- Keep Antigravity guidance aligned between root `AGENTS.md` and `ANTIGRAVITY.md`.
 - Keep automated review configuration aligned with the repository constraints.
 
 ## Pull Request Creation
@@ -123,3 +126,24 @@ Constraint: <specific rule>
 Why it matters: <release or architecture risk>
 Recommended path: <safe alternative>
 ```
+
+## Operating Principles
+
+1. Read `AGENTS.md` before taking any action.
+2. Keep changes scoped, conservative, and aligned with existing repository
+   patterns.
+3. Run `npm run check` before every commit; never commit a failing state.
+4. Never hand-edit generated outputs; regenerate them from source.
+5. Keep standard-owned files and sections in line with the HQ
+   `REPO_STANDARD.md` rather than diverging locally.
+
+## Git Boundaries
+
+Codex may inspect git status and diffs freely. Codex must not reset, discard,
+or overwrite changes it did not make. Existing local edits are assumed to
+belong to Bradley Potts, Claude Code, or another active process.
+
+Codex validates changes, then stages, commits, and pushes them directly to
+`main`. Codex creates tags and GitHub Releases only when Bradley Potts says to
+get this repo ready for release; package publishing stays with Bradley Potts.
+Pull requests require Bradley's explicit exception.

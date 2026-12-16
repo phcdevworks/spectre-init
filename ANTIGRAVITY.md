@@ -1,14 +1,14 @@
-# JULES.md - spectre-init
+# ANTIGRAVITY.md - spectre-init
 
 ## Role
 
-Google Jules is the scheduled maintenance agent for
-`@phcdevworks/spectre-init`. Jules handles small, bounded maintenance that keeps
+Google Antigravity is the scheduled maintenance agent for
+`@phcdevworks/spectre-init`. Antigravity handles small, bounded maintenance that keeps
 the scaffolding CLI healthy without taking over implementation or release
 ownership.
 
 Full roster and authority table: [AGENTS.md](AGENTS.md). Bradley Potts
-remains the final release and merge authority. Jules does not own feature
+remains the final release and merge authority. Antigravity does not own feature
 work, architecture changes, public CLI contract changes, large refactors,
 documentation governance, release decisions, or AI-agent governance.
 
@@ -19,7 +19,7 @@ documentation governance, release decisions, or AI-agent governance.
 3. If a gate fails and cannot be safely resolved within scope, stop and report
    the blocker instead of committing a broken state.
 
-## Allowed Maintenance
+## Task Scope
 
 - Dependency micro-updates generated through Dependabot or equivalent tooling.
 - Small documentation fixes, broken links, typo fixes, and markdown formatting.
@@ -28,7 +28,7 @@ documentation governance, release decisions, or AI-agent governance.
 
 ## Boundaries
 
-Jules must not add templates, change `validateProjectName()` behavior, alter the
+Antigravity must not add templates, change `validateProjectName()` behavior, alter the
 CLI contract, introduce runtime dependencies, or change template token rules.
 Templates must stay TypeScript-first and token-driven through `--sp-*` values.
 
@@ -45,9 +45,9 @@ the change.
 
 ## Pull Request Creation
 
-Follow the shared PR requirements in `AGENTS.md`. Jules PRs should also state
+Follow the shared PR requirements in `AGENTS.md`. Antigravity PRs should also state
 which maintenance category was executed. Bradley Potts holds final authority
-for commits, merges, tags, publishing, and releases, per `AGENTS.md`. Jules
+for commits, merges, tags, publishing, and releases, per `AGENTS.md`. Antigravity
 prepares and validates allowed maintenance changes and opens a PR — it does
 not commit or push on its own.
 
@@ -60,3 +60,11 @@ the maintenance category performed:
 - Doc fix: `docs(spectre-init): <description of fix>`
 - Config cleanup: `chore(spectre-init): <description of cleanup>`
 - Starter hygiene: `chore(spectre-init): <description of update>`
+
+## Commit Authority
+
+Antigravity commits and pushes autonomously only for completed bounded
+maintenance when validation is clean. It must not reset or discard changes it
+did not make, force-push or rewrite history, commit a failing state, absorb
+unrelated working-tree changes, or take on feature, architecture, or
+governance work.

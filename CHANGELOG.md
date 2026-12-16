@@ -4,10 +4,38 @@ All notable changes to this project will be documented here. The format follows 
 
 ## [Unreleased]
 
+### Added
+
+- A manual `Publish to npm` GitHub Actions workflow publishes a tagged release
+  through npm Trusted Publishing (OIDC), so no npm token is stored. It refuses
+  to publish a version without a `v<version>` tag or one already on npm.
+  Trusted Publishing must be configured for this package on npmjs.com before
+  the first run.
+
 ### Changed
 
-- Refreshed generated templates to `@phcdevworks/spectre-ui` 5.9.0, Astro
-  7.4.12, and Vite 8.3.8.
+- Brought the repo to the companywide repo standard (`REPO_STANDARD.md` in both
+  HQ roots, 2026-12-15): standard `.editorconfig`, `.gitattributes`, and
+  `.claude/settings.json`, Dependabot config, and issue templates; every agent
+  guide carries the required sections; guides name Claude Code without a model
+  ID. Added `.codex/README.md` and a release-readiness playbook. Retired issue
+  templates `docs_request.md`; their standard replacements cover them.
+- Google Antigravity replaces Google Jules as the bounded automated-maintenance
+  agent (Bradley Potts, 2026-12-15), with the same scope and commit authority:
+  `JULES.md` is now `ANTIGRAVITY.md`, and every agent guide names Antigravity.
+- CI uses `actions/checkout@v7`, matching the other npm packages.
+- Claude Code now has read-only git access here, as companywide (Bradley
+  Potts, 2026-12-12): it may read status, diffs, and history, and every
+  mutating git command stays denied in the agent guides and
+  `.claude/settings.json`. Codex still executes all commits and pushes.
+- Refreshed generated templates to Astro 7.5.2 and Vite 8.4.4.
+- Raised the `vanilla` and `shell-app` templates' `@phcdevworks/spectre-shell`
+  pin to `^1.8.1`.
+- Raised the generated templates' design-system pins to
+  `@phcdevworks/spectre-tokens` `^4.19.0` and `@phcdevworks/spectre-ui`
+  `^5.12.0` (all templates), `@phcdevworks/spectre-components` `^1.28.0`
+  (`shell-app`), and `@phcdevworks/spectre-ui-astro` `^4.17.0` (`astro`),
+  with regenerated template lockfiles.
 - Updated the CLI development toolchain and npm package-manager declaration.
 - Raised the supported Node.js range to `^22.22.2 || ^24.15.0 || >=26.0.0`
   to match the runtime `@inquirer/prompts` 8.x dependency tree and npm 12.

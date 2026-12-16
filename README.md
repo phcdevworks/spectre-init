@@ -12,7 +12,7 @@ packages) but is not itself a dependency of any other repo in the workspace.
 ## Repository Snapshot
 
 | Field | Value |
-|-------|-------|
+| --- | --- |
 | Project team | `project-shell` |
 | Repository role | Spectre project scaffolding CLI |
 | Package/artifact | `@phcdevworks/spectre-init` |
@@ -30,14 +30,14 @@ packages) but is not itself a dependency of any other repo in the workspace.
 ## Documentation Map
 
 | Guide | Path |
-|-------|------|
+| --- | --- |
 | Usage | [USAGE.md](USAGE.md) |
 | Agent rules | [AGENTS.md](AGENTS.md) |
 | Claude Code | [CLAUDE.md](CLAUDE.md) |
 | Codex | [CODEX.md](CODEX.md) |
 | Copilot | [COPILOT.md](COPILOT.md) |
-| Jules | [JULES.md](JULES.md) |
-| Grok  | [GROK.md](GROK.md)   |
+| Antigravity | [ANTIGRAVITY.md](ANTIGRAVITY.md) |
+| Grok | [GROK.md](GROK.md) |
 | Roadmap | [ROADMAP.md](ROADMAP.md) |
 | Todo | [TODO.md](TODO.md) |
 | Changelog | [CHANGELOG.md](CHANGELOG.md) |
@@ -220,7 +220,7 @@ Useful scripts:
 
 AI-agent coordination starts in [AGENTS.md](./AGENTS.md), with companion
 guidance in [CLAUDE.md](./CLAUDE.md), [CODEX.md](./CODEX.md),
-[COPILOT.md](./COPILOT.md), [JULES.md](./JULES.md), [GROK.md](./GROK.md), and
+[COPILOT.md](./COPILOT.md), [ANTIGRAVITY.md](./ANTIGRAVITY.md), [GROK.md](./GROK.md), and
 [.github/copilot-instructions.md](./.github/copilot-instructions.md).
 
 ### Troubleshooting
@@ -234,13 +234,13 @@ guidance in [CLAUDE.md](./CLAUDE.md), [CODEX.md](./CODEX.md),
 
 ## AI And Automation Boundaries
 
-Claude Code (`claude-sonnet-4-6`) is the primary development agent for this
+Claude Code is the primary development agent for this
 repository. Codex handles releases, including cutting tagged releases and
-GitHub Releases, and production stabilization. Jules handles small automated
+GitHub Releases, and production stabilization. Antigravity handles small automated
 fixes and dependency updates. GitHub Copilot provides development support.
 
-Codex, Copilot, and Jules have commit, push, and tag authority in this
-repository. Claude Code has no git access and hands validated work to Codex
+Codex, Copilot, and Antigravity have commit, push, and tag authority in this
+repository. Claude Code has read-only git access and hands validated work to Codex
 or Bradley Potts for git operations. Publishing to npm
 remains Bradley Potts's sole authority. See [AGENTS.md](AGENTS.md) for the
 full commit-policy and release-authority grant.
