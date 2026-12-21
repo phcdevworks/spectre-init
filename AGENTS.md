@@ -289,13 +289,13 @@ Templates must pin these current versions. Update this table when upstream packa
 
 | Package | Current version |
 | --- | --- |
-| `@phcdevworks/spectre-shell` | 1.8.1 |
+| `@phcdevworks/spectre-shell` | 1.8.2 |
 | `@phcdevworks/spectre-shell-router` | 1.6.0 |
 | `@phcdevworks/spectre-shell-signals` | 1.6.1 |
-| `@phcdevworks/spectre-tokens` | 4.19.0 |
-| `@phcdevworks/spectre-ui` | 5.12.0 |
-| `@phcdevworks/spectre-components` | 1.28.0 |
-| `@phcdevworks/spectre-ui-astro` | 4.17.0 |
+| `@phcdevworks/spectre-tokens` | 4.20.0 |
+| `@phcdevworks/spectre-ui` | 5.13.0 |
+| `@phcdevworks/spectre-components` | 1.29.0 |
+| `@phcdevworks/spectre-ui-astro` | 4.18.0 |
 
 ## Working Boundaries
 

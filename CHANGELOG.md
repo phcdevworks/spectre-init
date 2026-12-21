@@ -4,6 +4,12 @@ All notable changes to this project will be documented here. The format follows 
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-22
+
+**Release Title:** Repository Standard and Ecosystem Refresh
+
+Contract change type: semantic change
+
 ### Added
 
 - A manual `Publish to npm` GitHub Actions workflow publishes a tagged release
@@ -28,17 +34,18 @@ All notable changes to this project will be documented here. The format follows 
   Potts, 2026-12-12): it may read status, diffs, and history, and every
   mutating git command stays denied in the agent guides and
   `.claude/settings.json`. Codex still executes all commits and pushes.
-- Refreshed generated templates to Astro 7.5.2 and Vite 8.4.4.
+- Refreshed generated templates to Astro 7.5.2 and Vite 8.4.5.
 - Raised the `vanilla` and `shell-app` templates' `@phcdevworks/spectre-shell`
-  pin to `^1.8.1`.
+  pin to `^1.8.2`.
 - Raised the generated templates' design-system pins to
-  `@phcdevworks/spectre-tokens` `^4.19.0` and `@phcdevworks/spectre-ui`
-  `^5.12.0` (all templates), `@phcdevworks/spectre-components` `^1.28.0`
-  (`shell-app`), and `@phcdevworks/spectre-ui-astro` `^4.17.0` (`astro`),
+  `@phcdevworks/spectre-tokens` `^4.20.0` and `@phcdevworks/spectre-ui`
+  `^5.13.0` (all templates), `@phcdevworks/spectre-components` `^1.29.0`
+  (`shell-app`), and `@phcdevworks/spectre-ui-astro` `^4.18.0` (`astro`),
   with regenerated template lockfiles.
-- Updated the CLI development toolchain and npm package-manager declaration.
+- Updated the CLI runtime prompts dependency, development toolchain, manifest
+  validation dependency, and npm package-manager declaration.
 - Raised the supported Node.js range to `^22.22.2 || ^24.15.0 || >=26.0.0`
-  to match the runtime `@inquirer/prompts` 8.x dependency tree and npm 12.
+  to match the runtime `@inquirer/prompts` dependency tree and npm 12.
   Node 22.13–22.22.1 and 24.0–24.14 are no longer supported.
 
 ### Fixed

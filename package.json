@@ -1,6 +1,6 @@
 {
   "name": "@phcdevworks/spectre-init",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "@phcdevworks/spectre-init is the project-initialization tool for the Spectre platform. It creates new applications from PHCDevworks' established architecture, conventions, and package contracts.",
   "type": "module",
   "packageManager": "npm@12.2.3",
@@ -56,10 +56,10 @@
     "check:cli-options": "node --experimental-strip-types scripts/check-cli-options.ts"
   },
   "devDependencies": {
-    "@phcdevworks/spectre-manifest": "^2.0.0",
+    "@phcdevworks/spectre-manifest": "^2.1.0",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^26.6.12",
-    "@typescript/native": "npm:typescript@^7.0.2",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "eslint": "^10.17.0",
     "jiti": "^2.7.0",
     "prettier": "^3.10.3",
@@ -67,7 +67,7 @@
     "typescript-eslint": "^8.76.0"
   },
   "dependencies": {
-    "@inquirer/prompts": "^10.0.0",
+    "@inquirer/prompts": "^10.0.1",
     "fs-extra": "^11.4.1"
   }
 }

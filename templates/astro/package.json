@@ -9,13 +9,13 @@
     "check:ecosystem": "spectre-manifest-validate spectre.manifest.json && spectre-manifest-check spectre.manifest.json ."
   },
   "dependencies": {
-    "@phcdevworks/spectre-tokens": "^4.19.0",
-    "@phcdevworks/spectre-ui": "^5.12.0",
-    "@phcdevworks/spectre-ui-astro": "^4.17.0",
+    "@phcdevworks/spectre-tokens": "^4.20.0",
+    "@phcdevworks/spectre-ui": "^5.13.0",
+    "@phcdevworks/spectre-ui-astro": "^4.18.0",
     "astro": "^7.5.2"
   },
   "devDependencies": {
-    "@phcdevworks/spectre-manifest": "^2.0.0",
-    "typescript": "^7.0.2"
+    "@phcdevworks/spectre-manifest": "^2.1.0",
+    "typescript": "^7.1.2"
   }
 }
